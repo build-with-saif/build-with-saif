@@ -81,11 +81,11 @@ I'm **Saif**, a full-stack software engineer with **3+ years of experience** bui
 
 ## 📈 Contribution dashboard · 2026
 
-<p align="center"><img src="https://raw.githubusercontent.com/build-with-saif/build-with-saif/main/assets/activity-2026-calendar.svg" width="100%" alt="2026 contribution calendar, matching the dates and levels in GitHub's native calendar" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/build-with-saif/build-with-saif/main/assets/activity-2026-calendar-v2.svg" width="100%" alt="2026 contribution calendar, matching the dates and levels in GitHub's native calendar" /></p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/build-with-saif/build-with-saif/main/assets/activity-2026-weekly.svg" width="100%" alt="2026 weekly contributions, calculated from the same GitHub calendar" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/build-with-saif/build-with-saif/main/assets/activity-2026-weekly-v2.svg" width="100%" alt="2026 weekly contributions, calculated from the same GitHub calendar" /></p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/build-with-saif/build-with-saif/main/assets/activity-2026-monthly.svg" width="100%" alt="2026 monthly contribution totals, calculated from the same GitHub calendar" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/build-with-saif/build-with-saif/main/assets/activity-2026-monthly-v2.svg" width="100%" alt="2026 monthly contribution totals, calculated from the same GitHub calendar" /></p>
 
 [View the 2026 GitHub calendar](https://github.com/build-with-saif?tab=overview&from=2026-01-01&to=2026-12-31)
 
