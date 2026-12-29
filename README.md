@@ -1,72 +1,75 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/saif-ullah-codes/saif-ullah-codes/main/assets/banner.svg" width="100%" alt="Saif Ullah — Full-Stack Software Engineer" />
+</p>
+
 <div align="center">
 
-# Hi, I'm Saif Ullah
+### ⚡ Code. Create. Automate.
 
-### Full-Stack Software Engineer
+Building web, mobile, and AI-powered experiences from idea to deployment.
 
-**Web applications · Mobile products · AI workflow automation**
-
-I turn product ideas into reliable applications, from the interface and APIs to cloud deployment.
-
-[Connect on LinkedIn](https://www.linkedin.com/in/saif-ullah-412060417/)
+[![LinkedIn](https://img.shields.io/badge/LET'S_CONNECT-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saif-ullah-412060417/)
 
 </div>
 
----
+## 👨‍💻 A little about me
 
-## About me
+I'm **Saif**, a full-stack software engineer with **3+ years of experience** building production web and mobile applications. I enjoy thoughtful interfaces, solid backend systems, real-time features, and automations that make everyday work easier.
 
-I'm a software engineer with **3+ years of experience** building production web and mobile applications across fintech, real estate, e-commerce, and AI-driven products.
+<table>
+<tr>
+<td align="center" width="33%"><h3>🌐 Web &amp; Mobile</h3><p>Responsive interfaces<br/>Cross-platform experiences</p></td>
+<td align="center" width="33%"><h3>⚙️ Backend &amp; APIs</h3><p>Reliable services<br/>Real-time systems</p></td>
+<td align="center" width="33%"><h3>✨ AI &amp; Automation</h3><p>Intelligent workflows<br/>Connected tools</p></td>
+</tr>
+</table>
 
-My work spans **React, Next.js, Vue.js, Django, and Node.js**, with end-to-end ownership from architecture to deployment. I also build cross-platform mobile apps with **React Native** and automate business workflows with **n8n, Make.com, and LLMs**.
+## 🛠️ My toolkit
 
-## What I build
+### Frontend & mobile
 
-- **Web & mobile products** — responsive interfaces, backend APIs, and cross-platform applications.
-- **Real-time experiences** — live updates, notifications, activity feeds, and threaded discussions.
-- **Product integrations** — authentication, subscriptions, payments, messaging, and analytics.
-- **AI & automation systems** — content-generation tools, intelligent data processing, and connected workflows.
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111827)
+![React](https://img.shields.io/badge/React-149ECA?style=for-the-badge&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-111827?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-42B883?style=for-the-badge&logo=vuedotjs&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-0E7490?style=for-the-badge&logo=react&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
 
-## Technology stack
+### Backend & data
 
-| Area | Technologies |
-| :--- | :--- |
-| **Languages** | TypeScript, JavaScript, Python, HTML, CSS |
-| **Frontend & mobile** | React, Next.js, Vue.js, React Native, Tailwind CSS, Redux, Pinia, Quasar, shadcn/ui |
-| **Backend & APIs** | Django, Django REST Framework, FastAPI, Node.js, Express |
-| **Data & real-time** | PostgreSQL, MongoDB, Convex, Appwrite, Firebase, WebSockets |
-| **Integrations** | Stripe, Plaid, Twilio, Google Maps, Clerk, NextAuth |
-| **Automation** | n8n, Make.com, LLM integrations |
-| **Testing & delivery** | Jest, React Testing Library, Selenium, AWS, Docker, Linux, CI/CD, Vercel |
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-16876B?style=for-the-badge&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-334155?style=for-the-badge&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-DD6500?style=for-the-badge&logo=firebase&logoColor=white)
 
-## Selected work
+### Automation, testing & delivery
 
-### AI Podcast Generator
-A full-stack platform that turns a topic into podcast scripts, thumbnails, and voiceovers. Includes authentication, creator profiles, subscriptions, and a content-management dashboard.
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Make](https://img.shields.io/badge/Make-6D00CC?style=for-the-badge&logo=make&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=111827)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-### AI Workflow Automation
-An internal platform connecting LLMs and n8n workflows to automate repetitive tasks, process data, and integrate business systems.
+**Also work with:** Convex · Appwrite · WebSockets · Pinia · Quasar · shadcn/ui · Stripe · Plaid · Twilio · Clerk · NextAuth · Selenium · React Testing Library · CI/CD
 
-### Chat Loop
-A social platform for threaded discussions, with real-time interactions, likes, replies, comments, and media uploads. Built with Next.js, MongoDB, and Clerk.
+## 📈 Coding activity
 
-### Vehicle Routing Optimization
-A multi-objective routing research project comparing ACO, NSGA-II, and NSGA-III, built with Python, React, MongoDB, and the Google Maps API.
+![Recent public coding activity](https://github-readme-activity-graph.vercel.app/graph?username=saif-ullah-codes&bg_color=0d1117&color=a78bfa&line=22d3ee&point=fb923c&area=true&area_color=7c3aed&hide_border=true)
 
-<sub>Project source code is maintained in private repositories.</sub>
-
-## How I work
-
-I care about clear architecture, responsive interfaces, useful tests, and dependable releases. My experience includes code reviews, agile delivery, cloud deployments, and monitoring production systems.
-
-**Education:** B.S. Computer Science · FAST-NUCES, Lahore
+<sub>This chart shows recent public activity. The GitHub contribution calendar below also includes anonymized private contributions.</sub>
 
 ---
 
 <div align="center">
 
-**Building useful products, one thoughtful solution at a time.**
-
-[LinkedIn](https://www.linkedin.com/in/saif-ullah-412060417/)
+### 💜 Build with purpose. Keep improving.
 
 </div>
