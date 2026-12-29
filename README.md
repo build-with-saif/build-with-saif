@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/saif-ullah-codes/saif-ullah-codes/main/assets/banner.svg" width="100%" alt="Saif Ullah — Full-Stack Software Engineer" />
+  <img src="https://raw.githubusercontent.com/build-with-saif/build-with-saif/main/assets/banner.svg" width="100%" alt="Saif Ullah — Full-Stack Software Engineer" />
 </p>
 
 <div align="center">
@@ -74,20 +74,27 @@ I'm **Saif**, a full-stack software engineer with **3+ years of experience** bui
 
 <table>
 <tr>
-<td width="85" align="center"><img src="https://raw.githubusercontent.com/saif-ullah-codes/saif-ullah-codes/main/assets/fast-lahore.png" width="60" alt="FAST-NUCES logo" /></td>
+<td width="85" align="center"><img src="https://raw.githubusercontent.com/build-with-saif/build-with-saif/main/assets/fast-lahore.png" width="60" alt="FAST-NUCES logo" /></td>
 <td><strong>Bachelor of Science in Computer Science</strong><br/>FAST-NUCES · Lahore, Pakistan<br/><sub>August 2019 – June 2023</sub></td>
 </tr>
 </table>
 
 ## 🎨 Visual rhythm
 
-![Illustrative rhythm — sample data, not contribution history](https://raw.githubusercontent.com/saif-ullah-codes/saif-ullah-codes/main/assets/sample-activity.svg)
+![Illustrative rhythm — sample data, not contribution history](https://raw.githubusercontent.com/build-with-saif/build-with-saif/main/assets/sample-activity.svg)
 
 ## 📈 Contribution dashboard
 
-![Historical GitHub contributions: monthly trends and yearly totals](https://raw.githubusercontent.com/saif-ullah-codes/saif-ullah-codes/main/assets/activity-purple.svg)
+<p align="center"><img src="https://raw.githubusercontent.com/build-with-saif/build-with-saif/main/assets/activity-2024.svg" width="100%" alt="2024 contribution trend: 804 verified contributions" /></p>
 
-[Explore 2024 activity](https://github.com/saif-ullah-codes?tab=overview&from=2024-12-01&to=2024-12-31) · [Explore 2025 activity](https://github.com/saif-ullah-codes?tab=overview&from=2025-12-01&to=2025-12-31)
+<table>
+<tr>
+<td width="62%"><img src="https://raw.githubusercontent.com/build-with-saif/build-with-saif/main/assets/activity-2025.svg" width="100%" alt="2025 monthly contributions: 138 verified contributions" /></td>
+<td width="38%"><img src="https://raw.githubusercontent.com/build-with-saif/build-with-saif/main/assets/activity-yearly.svg" width="100%" alt="Yearly contribution comparison: 2024 and 2025" /></td>
+</tr>
+</table>
+
+[Explore 2024 activity](https://github.com/build-with-saif?tab=overview&from=2024-12-01&to=2024-12-31) · [Explore 2025 activity](https://github.com/build-with-saif?tab=overview&from=2025-12-01&to=2025-12-31)
 
 <sub>A historical snapshot from my GitHub calendars. Public and anonymized private counts are included; private repository names and code remain hidden.</sub>
 
