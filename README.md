@@ -79,24 +79,17 @@ I'm **Saif**, a full-stack software engineer with **3+ years of experience** bui
 </tr>
 </table>
 
-## 🎨 Visual rhythm
+## 📈 Contribution dashboard · 2026
 
-![Illustrative rhythm — sample data, not contribution history](https://raw.githubusercontent.com/build-with-saif/build-with-saif/main/assets/sample-activity.svg)
+<p align="center"><img src="https://raw.githubusercontent.com/build-with-saif/build-with-saif/main/assets/activity-2026-calendar.svg" width="100%" alt="2026 contribution calendar, matching the dates and levels in GitHub's native calendar" /></p>
 
-## 📈 Contribution dashboard
+<p align="center"><img src="https://raw.githubusercontent.com/build-with-saif/build-with-saif/main/assets/activity-2026-weekly.svg" width="100%" alt="2026 weekly contributions, calculated from the same GitHub calendar" /></p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/build-with-saif/build-with-saif/main/assets/activity-2024.svg" width="100%" alt="2024 contribution trend: 804 verified contributions" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/build-with-saif/build-with-saif/main/assets/activity-2026-monthly.svg" width="100%" alt="2026 monthly contribution totals, calculated from the same GitHub calendar" /></p>
 
-<table>
-<tr>
-<td width="62%"><img src="https://raw.githubusercontent.com/build-with-saif/build-with-saif/main/assets/activity-2025.svg" width="100%" alt="2025 monthly contributions: 138 verified contributions" /></td>
-<td width="38%"><img src="https://raw.githubusercontent.com/build-with-saif/build-with-saif/main/assets/activity-yearly.svg" width="100%" alt="Yearly contribution comparison: 2024 and 2025" /></td>
-</tr>
-</table>
+[View the 2026 GitHub calendar](https://github.com/build-with-saif?tab=overview&from=2026-01-01&to=2026-12-31)
 
-[Explore 2024 activity](https://github.com/build-with-saif?tab=overview&from=2024-12-01&to=2024-12-31) · [Explore 2025 activity](https://github.com/build-with-saif?tab=overview&from=2025-12-01&to=2025-12-31)
-
-<sub>A historical snapshot from my GitHub calendars. Public and anonymized private counts are included; private repository names and code remain hidden.</sub>
+<sub>A snapshot of the same 2026 calendar shown below, including synthetic contribution-calendar artwork. Public and anonymized private counts are included; private code remains private. The images update when the snapshot is refreshed.</sub>
 
 ---
 
