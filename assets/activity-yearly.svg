@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="438" height="355" viewBox="738 580 438 355" role="img" aria-label="GitHub contribution archive: 804 contributions in 2024 and 138 in 2025">
+<defs><linearGradient id="area" x2="0" y2="1"><stop stop-color="#22D3EE" stop-opacity=".35"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></linearGradient><linearGradient id="trim"><stop stop-color="#22D3EE"/><stop offset="1" stop-color="#A78BFA"/></linearGradient></defs>
+<rect width="1200" height="1000" rx="24" fill="#0D1117"/><rect width="1200" height="5" rx="2" fill="url(#trim)"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="36" y="55" fill="#F8FAFC" font-size="30" font-weight="700" text-anchor="start">Contribution archive</text>
+<text x="36" y="84" fill="#BEB4D5" font-size="15" font-weight="400" text-anchor="start">2024–2025 · verified GitHub activity · anonymized totals</text>
+<rect x="36" y="108" width="360" height="102" rx="16" fill="#221C38" stroke="#393152"/>
+<text x="60" y="153" fill="#C4B5FD" font-size="36" font-weight="700" text-anchor="start">942</text>
+<text x="60" y="184" fill="#BEB4D5" font-size="12" font-weight="400" text-anchor="start">RECORDED CONTRIBUTIONS</text>
+<rect x="420" y="108" width="360" height="102" rx="16" fill="#221C38" stroke="#393152"/>
+<text x="444" y="153" fill="#C4B5FD" font-size="36" font-weight="700" text-anchor="start">99</text>
+<text x="444" y="184" fill="#BEB4D5" font-size="12" font-weight="400" text-anchor="start">DAYS WITH CONTRIBUTIONS</text>
+<rect x="804" y="108" width="360" height="102" rx="16" fill="#221C38" stroke="#393152"/>
+<text x="828" y="153" fill="#C4B5FD" font-size="36" font-weight="700" text-anchor="start">24</text>
+<text x="828" y="184" fill="#BEB4D5" font-size="12" font-weight="400" text-anchor="start">MONTHS IN THIS SNAPSHOT</text>
+<rect x="36" y="236" width="1128" height="330" rx="16" fill="#15122C" stroke="#393152"/>
+<text x="60" y="274" fill="#F8FAFC" font-size="21" font-weight="700" text-anchor="start">2024 · monthly contribution trend</text>
+<text x="1140" y="274" fill="#22D3EE" font-size="16" font-weight="700" text-anchor="end">804 contributions</text>
+<line x1="86" x2="1120" y1="492.0" y2="492.0" stroke="#393552" stroke-dasharray="3 5"/>
+<text x="74" y="496.0" fill="#A89CBD" font-size="11" font-weight="400" text-anchor="end">0</text>
+<line x1="86" x2="1120" y1="447.0" y2="447.0" stroke="#393552" stroke-dasharray="3 5"/>
+<text x="74" y="451.0" fill="#A89CBD" font-size="11" font-weight="400" text-anchor="end">60</text>
+<line x1="86" x2="1120" y1="402.0" y2="402.0" stroke="#393552" stroke-dasharray="3 5"/>
+<text x="74" y="406.0" fill="#A89CBD" font-size="11" font-weight="400" text-anchor="end">120</text>
+<line x1="86" x2="1120" y1="357.0" y2="357.0" stroke="#393552" stroke-dasharray="3 5"/>
+<text x="74" y="361.0" fill="#A89CBD" font-size="11" font-weight="400" text-anchor="end">180</text>
+<line x1="86" x2="1120" y1="312.0" y2="312.0" stroke="#393552" stroke-dasharray="3 5"/>
+<text x="74" y="316.0" fill="#A89CBD" font-size="11" font-weight="400" text-anchor="end">240</text>
+<path d="M86,492 L86,492.0 L180,492.0 L274,492.0 L368,492.0 L462,492.0 L556,446.25 L650,326.25 L744,432.75 L838,395.25 L932,372.75 L1026,402.75 L1120,465.0 L1120,492 Z" fill="url(#area)"/><polyline points="86,492.0 180,492.0 274,492.0 368,492.0 462,492.0 556,446.25 650,326.25 744,432.75 838,395.25 932,372.75 1026,402.75 1120,465.0" fill="none" stroke="#22D3EE" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="86" cy="492.0" r="5" fill="#C4B5FD"/>
+<text x="86" y="531" fill="#BEB4D5" font-size="12" font-weight="400" text-anchor="middle">Jan</text>
+<circle cx="180" cy="492.0" r="5" fill="#C4B5FD"/>
+<text x="180" y="531" fill="#BEB4D5" font-size="12" font-weight="400" text-anchor="middle">Feb</text>
+<circle cx="274" cy="492.0" r="5" fill="#C4B5FD"/>
+<text x="274" y="531" fill="#BEB4D5" font-size="12" font-weight="400" text-anchor="middle">Mar</text>
+<circle cx="368" cy="492.0" r="5" fill="#C4B5FD"/>
+<text x="368" y="531" fill="#BEB4D5" font-size="12" font-weight="400" text-anchor="middle">Apr</text>
+<circle cx="462" cy="492.0" r="5" fill="#C4B5FD"/>
+<text x="462" y="531" fill="#BEB4D5" font-size="12" font-weight="400" text-anchor="middle">May</text>
+<circle cx="556" cy="446.25" r="5" fill="#C4B5FD"/>
+<text x="556" y="433.25" fill="#C4B5FD" font-size="13" font-weight="700" text-anchor="middle">61</text>
+<text x="556" y="531" fill="#BEB4D5" font-size="12" font-weight="400" text-anchor="middle">Jun</text>
+<circle cx="650" cy="326.25" r="5" fill="#C4B5FD"/>
+<text x="650" y="313.25" fill="#C4B5FD" font-size="13" font-weight="700" text-anchor="middle">221</text>
+<text x="650" y="531" fill="#BEB4D5" font-size="12" font-weight="400" text-anchor="middle">Jul</text>
+<circle cx="744" cy="432.75" r="5" fill="#C4B5FD"/>
+<text x="744" y="419.75" fill="#C4B5FD" font-size="13" font-weight="700" text-anchor="middle">79</text>
+<text x="744" y="531" fill="#BEB4D5" font-size="12" font-weight="400" text-anchor="middle">Aug</text>
+<circle cx="838" cy="395.25" r="5" fill="#C4B5FD"/>
+<text x="838" y="382.25" fill="#C4B5FD" font-size="13" font-weight="700" text-anchor="middle">129</text>
+<text x="838" y="531" fill="#BEB4D5" font-size="12" font-weight="400" text-anchor="middle">Sep</text>
+<circle cx="932" cy="372.75" r="5" fill="#C4B5FD"/>
+<text x="932" y="359.75" fill="#C4B5FD" font-size="13" font-weight="700" text-anchor="middle">159</text>
+<text x="932" y="531" fill="#BEB4D5" font-size="12" font-weight="400" text-anchor="middle">Oct</text>
+<circle cx="1026" cy="402.75" r="5" fill="#C4B5FD"/>
+<text x="1026" y="389.75" fill="#C4B5FD" font-size="13" font-weight="700" text-anchor="middle">119</text>
+<text x="1026" y="531" fill="#BEB4D5" font-size="12" font-weight="400" text-anchor="middle">Nov</text>
+<circle cx="1120" cy="465.0" r="5" fill="#C4B5FD"/>
+<text x="1120" y="452.0" fill="#C4B5FD" font-size="13" font-weight="700" text-anchor="middle">36</text>
+<text x="1120" y="531" fill="#BEB4D5" font-size="12" font-weight="400" text-anchor="middle">Dec</text>
+<rect x="36" y="594" width="690" height="326" rx="16" fill="#15122C" stroke="#393152"/>
+<text x="60" y="633" fill="#F8FAFC" font-size="21" font-weight="700" text-anchor="start">2025 · monthly contributions</text>
+<text x="702" y="633" fill="#C4B5FD" font-size="16" font-weight="700" text-anchor="end">138 total</text>
+<rect x="83" y="682.2" width="25" height="160.79999999999998" rx="4" fill="#A78BFA"/>
+<text x="95.5" y="670.2" fill="#C4B5FD" font-size="13" font-weight="700" text-anchor="middle">67</text>
+<text x="95.5" y="878" fill="#BEB4D5" font-size="10" font-weight="400" text-anchor="middle">Jan</text>
+<rect x="135" y="831.0" width="25" height="12.0" rx="4" fill="#22D3EE"/>
+<text x="147.5" y="819.0" fill="#C4B5FD" font-size="13" font-weight="700" text-anchor="middle">5</text>
+<text x="147.5" y="878" fill="#BEB4D5" font-size="10" font-weight="400" text-anchor="middle">Feb</text>
+<rect x="187" y="751.8" width="25" height="91.2" rx="4" fill="#A78BFA"/>
+<text x="199.5" y="739.8" fill="#C4B5FD" font-size="13" font-weight="700" text-anchor="middle">38</text>
+<text x="199.5" y="878" fill="#BEB4D5" font-size="10" font-weight="400" text-anchor="middle">Mar</text>
+<rect x="239" y="775.8" width="25" height="67.2" rx="4" fill="#22D3EE"/>
+<text x="251.5" y="763.8" fill="#C4B5FD" font-size="13" font-weight="700" text-anchor="middle">28</text>
+<text x="251.5" y="878" fill="#BEB4D5" font-size="10" font-weight="400" text-anchor="middle">Apr</text>
+<rect x="291" y="843.0" width="25" height="2" rx="4" fill="#A78BFA"/>
+<text x="303.5" y="878" fill="#BEB4D5" font-size="10" font-weight="400" text-anchor="middle">May</text>
+<rect x="343" y="843.0" width="25" height="2" rx="4" fill="#22D3EE"/>
+<text x="355.5" y="878" fill="#BEB4D5" font-size="10" font-weight="400" text-anchor="middle">Jun</text>
+<rect x="395" y="843.0" width="25" height="2" rx="4" fill="#A78BFA"/>
+<text x="407.5" y="878" fill="#BEB4D5" font-size="10" font-weight="400" text-anchor="middle">Jul</text>
+<rect x="447" y="843.0" width="25" height="2" rx="4" fill="#22D3EE"/>
+<text x="459.5" y="878" fill="#BEB4D5" font-size="10" font-weight="400" text-anchor="middle">Aug</text>
+<rect x="499" y="843.0" width="25" height="2" rx="4" fill="#A78BFA"/>
+<text x="511.5" y="878" fill="#BEB4D5" font-size="10" font-weight="400" text-anchor="middle">Sep</text>
+<rect x="551" y="843.0" width="25" height="2" rx="4" fill="#22D3EE"/>
+<text x="563.5" y="878" fill="#BEB4D5" font-size="10" font-weight="400" text-anchor="middle">Oct</text>
+<rect x="603" y="843.0" width="25" height="2" rx="4" fill="#A78BFA"/>
+<text x="615.5" y="878" fill="#BEB4D5" font-size="10" font-weight="400" text-anchor="middle">Nov</text>
+<rect x="655" y="843.0" width="25" height="2" rx="4" fill="#22D3EE"/>
+<text x="667.5" y="878" fill="#BEB4D5" font-size="10" font-weight="400" text-anchor="middle">Dec</text>
+<rect x="750" y="594" width="414" height="326" rx="16" fill="#15122C" stroke="#393152"/>
+<text x="774" y="633" fill="#F8FAFC" font-size="21" font-weight="700" text-anchor="start">Yearly totals</text>
+<text x="774" y="693" fill="#BEB4D5" font-size="16" font-weight="400" text-anchor="start">2024</text>
+<text x="1140" y="693" fill="#22D3EE" font-size="27" font-weight="700" text-anchor="end">804</text>
+<rect x="774" y="710" width="366" height="28" rx="6" fill="#25203A" stroke="#25203A"/>
+<rect x="774" y="710" width="366.0" height="28" rx="6" fill="#22D3EE" stroke="#22D3EE"/>
+<text x="774" y="797" fill="#BEB4D5" font-size="16" font-weight="400" text-anchor="start">2025</text>
+<text x="1140" y="797" fill="#C4B5FD" font-size="27" font-weight="700" text-anchor="end">138</text>
+<rect x="774" y="814" width="366" height="28" rx="6" fill="#25203A" stroke="#25203A"/>
+<rect x="774" y="814" width="62.82089552238806" height="28" rx="6" fill="#C4B5FD" stroke="#C4B5FD"/>
+<text x="774" y="888" fill="#A89CBD" font-size="12" font-weight="400" text-anchor="start">Public + anonymized private activity</text>
+<text x="36" y="961" fill="#A89CBD" font-size="12" font-weight="400" text-anchor="start">Source: GitHub profile calendars · snapshot December 2026 · repository names omitted</text>
+</g></svg>
