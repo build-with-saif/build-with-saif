@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Saif Ullah - Full-Stack Software Engineer">
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#15102d"/><stop offset="1" stop-color="#081c2d"/></linearGradient>
+<linearGradient id="accent"><stop stop-color="#a78bfa"/><stop offset="0.5" stop-color="#22d3ee"/><stop offset="1" stop-color="#fb923c"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#7c3aed" stop-opacity=".4"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#94a3b8" stroke-opacity=".08"/></pattern>
+</defs>
+<rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+<rect width="1200" height="360" rx="24" fill="url(#grid)"/>
+<circle cx="960" cy="165" r="250" fill="url(#glow)"/>
+<rect x="0" y="0" width="1200" height="6" rx="3" fill="url(#accent)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="64" y="77" fill="#a78bfa" font-size="17" font-weight="700" letter-spacing="4">FULL-STACK SOFTWARE ENGINEER</text>
+<text x="58" y="177" fill="#f8fafc" font-size="88" font-weight="800" letter-spacing="-3">SAIF ULLAH<tspan fill="#22d3ee">.</tspan></text>
+<text x="64" y="226" fill="#cbd5e1" font-size="23" letter-spacing="3">WEB / MOBILE / AI AUTOMATION</text>
+<rect x="64" y="265" width="178" height="36" rx="18" fill="#a78bfa" fill-opacity=".13" stroke="#a78bfa" stroke-opacity=".4"/>
+<text x="153" y="288" text-anchor="middle" fill="#c4b5fd" font-size="13" font-weight="700" letter-spacing="1">IDEA TO DEPLOYMENT</text>
+<circle cx="955" cy="180" r="112" fill="#0f172a" fill-opacity=".65" stroke="#a78bfa" stroke-opacity=".35"/>
+<circle cx="955" cy="180" r="135" fill="none" stroke="#22d3ee" stroke-opacity=".25" stroke-dasharray="3 12"/>
+<text x="955" y="208" text-anchor="middle" fill="#22d3ee" font-family="monospace" font-size="80" font-weight="700">&lt;/&gt;</text>
+<circle cx="1053" cy="87" r="9" fill="#fb923c"/>
+<circle cx="832" cy="234" r="6" fill="#a78bfa"/>
+<circle cx="1071" cy="254" r="5" fill="#22d3ee"/>
+</g>
+</svg>
