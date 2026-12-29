@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="348" viewBox="0 0 1100 348"><style>text{font-family:Arial,Helvetica,sans-serif}</style><rect x="1" y="1" width="1098" height="346" rx="18" fill="#0d1117" stroke="#30363d"/>
+<rect x="30" y="30" width="5" height="33" rx="2" fill="#a78bfa"/>
+<text x="49" y="49" fill="#e6edf3" font-size="23" text-anchor="start" font-weight="700">2026 / Monthly activity</text>
+<text x="49" y="73" fill="#8b949e" font-size="13" text-anchor="start" font-weight="400">1,016 total contributions · daily counts summed by calendar month</text>
+<line x1="66" y1="275.0" x2="1058" y2="275.0" stroke="#30363d" stroke-dasharray="3 5"/>
+<text x="53" y="279.0" fill="#8b949e" font-size="11" text-anchor="end" font-weight="400">0</text>
+<line x1="66" y1="243.8" x2="1058" y2="243.8" stroke="#30363d" stroke-dasharray="3 5"/>
+<text x="53" y="247.8" fill="#8b949e" font-size="11" text-anchor="end" font-weight="400">25</text>
+<line x1="66" y1="212.6" x2="1058" y2="212.6" stroke="#30363d" stroke-dasharray="3 5"/>
+<text x="53" y="216.6" fill="#8b949e" font-size="11" text-anchor="end" font-weight="400">50</text>
+<line x1="66" y1="181.4" x2="1058" y2="181.4" stroke="#30363d" stroke-dasharray="3 5"/>
+<text x="53" y="185.4" fill="#8b949e" font-size="11" text-anchor="end" font-weight="400">75</text>
+<line x1="66" y1="150.2" x2="1058" y2="150.2" stroke="#30363d" stroke-dasharray="3 5"/>
+<text x="53" y="154.2" fill="#8b949e" font-size="11" text-anchor="end" font-weight="400">100</text>
+<line x1="66" y1="119.0" x2="1058" y2="119.0" stroke="#30363d" stroke-dasharray="3 5"/>
+<text x="53" y="123.0" fill="#8b949e" font-size="11" text-anchor="end" font-weight="400">125</text>
+<rect x="81.00" y="160.18" width="52.67" height="114.82" rx="5" fill="#39d353"/>
+<text x="107.33333333333334" y="151.184" fill="#e6edf3" font-size="13" text-anchor="middle" font-weight="700">92</text>
+<text x="107.33333333333334" y="298" fill="#8b949e" font-size="12" text-anchor="middle" font-weight="400">Jan</text>
+<rect x="163.67" y="202.62" width="52.67" height="72.38" rx="5" fill="#a78bfa"/>
+<text x="190.00000000000003" y="193.61599999999999" fill="#e6edf3" font-size="13" text-anchor="middle" font-weight="700">58</text>
+<text x="190.00000000000003" y="298" fill="#8b949e" font-size="12" text-anchor="middle" font-weight="400">Feb</text>
+<rect x="246.33" y="168.92" width="52.67" height="106.08" rx="5" fill="#39d353"/>
+<text x="272.6666666666667" y="159.92" fill="#e6edf3" font-size="13" text-anchor="middle" font-weight="700">85</text>
+<text x="272.6666666666667" y="298" fill="#8b949e" font-size="12" text-anchor="middle" font-weight="400">Mar</text>
+<rect x="329.00" y="142.71" width="52.67" height="132.29" rx="5" fill="#a78bfa"/>
+<text x="355.3333333333333" y="133.71200000000002" fill="#e6edf3" font-size="13" text-anchor="middle" font-weight="700">106</text>
+<text x="355.3333333333333" y="298" fill="#8b949e" font-size="12" text-anchor="middle" font-weight="400">Apr</text>
+<rect x="411.67" y="168.92" width="52.67" height="106.08" rx="5" fill="#39d353"/>
+<text x="438.0" y="159.92" fill="#e6edf3" font-size="13" text-anchor="middle" font-weight="700">85</text>
+<text x="438.0" y="298" fill="#8b949e" font-size="12" text-anchor="middle" font-weight="400">May</text>
+<rect x="494.33" y="181.40" width="52.67" height="93.60" rx="5" fill="#a78bfa"/>
+<text x="520.6666666666667" y="172.4" fill="#e6edf3" font-size="13" text-anchor="middle" font-weight="700">75</text>
+<text x="520.6666666666667" y="298" fill="#8b949e" font-size="12" text-anchor="middle" font-weight="400">Jun</text>
+<rect x="577.00" y="181.40" width="52.67" height="93.60" rx="5" fill="#39d353"/>
+<text x="603.3333333333334" y="172.4" fill="#e6edf3" font-size="13" text-anchor="middle" font-weight="700">75</text>
+<text x="603.3333333333334" y="298" fill="#8b949e" font-size="12" text-anchor="middle" font-weight="400">Jul</text>
+<rect x="659.67" y="141.46" width="52.67" height="133.54" rx="5" fill="#a78bfa"/>
+<text x="686.0000000000001" y="132.464" fill="#e6edf3" font-size="13" text-anchor="middle" font-weight="700">107</text>
+<text x="686.0000000000001" y="298" fill="#8b949e" font-size="12" text-anchor="middle" font-weight="400">Aug</text>
+<rect x="742.33" y="205.11" width="52.67" height="69.89" rx="5" fill="#39d353"/>
+<text x="768.6666666666667" y="196.112" fill="#e6edf3" font-size="13" text-anchor="middle" font-weight="700">56</text>
+<text x="768.6666666666667" y="298" fill="#8b949e" font-size="12" text-anchor="middle" font-weight="400">Sep</text>
+<rect x="825.00" y="155.19" width="52.67" height="119.81" rx="5" fill="#a78bfa"/>
+<text x="851.3333333333334" y="146.192" fill="#e6edf3" font-size="13" text-anchor="middle" font-weight="700">96</text>
+<text x="851.3333333333334" y="298" fill="#8b949e" font-size="12" text-anchor="middle" font-weight="400">Oct</text>
+<rect x="907.67" y="172.66" width="52.67" height="102.34" rx="5" fill="#39d353"/>
+<text x="934.0000000000001" y="163.664" fill="#e6edf3" font-size="13" text-anchor="middle" font-weight="700">82</text>
+<text x="934.0000000000001" y="298" fill="#8b949e" font-size="12" text-anchor="middle" font-weight="400">Nov</text>
+<rect x="990.33" y="151.45" width="52.67" height="123.55" rx="5" fill="#a78bfa"/>
+<text x="1016.6666666666667" y="142.44799999999998" fill="#e6edf3" font-size="13" text-anchor="middle" font-weight="700">99</text>
+<text x="1016.6666666666667" y="298" fill="#8b949e" font-size="12" text-anchor="middle" font-weight="400">Dec</text>
+<text x="49" y="330" fill="#8b949e" font-size="12" text-anchor="start" font-weight="400">Includes synthetic calendar artwork · matches the calendar snapshot above.</text>
+</svg>

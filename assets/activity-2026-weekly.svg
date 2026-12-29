@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="322" viewBox="0 0 1100 322"><style>text{font-family:Arial,Helvetica,sans-serif}</style><rect x="1" y="1" width="1098" height="320" rx="18" fill="#0d1117" stroke="#30363d"/>
+<rect x="30" y="30" width="5" height="33" rx="2" fill="#a78bfa"/>
+<text x="49" y="49" fill="#e6edf3" font-size="23" text-anchor="start" font-weight="700">2026 / Weekly rhythm</text>
+<text x="49" y="73" fill="#8b949e" font-size="13" text-anchor="start" font-weight="400">Contributions per week · derived from the same calendar snapshot</text>
+<line x1="68" y1="252.0" x2="1058" y2="252.0" stroke="#30363d" stroke-dasharray="3 5"/>
+<text x="53" y="256.0" fill="#8b949e" font-size="11" text-anchor="end" font-weight="400">0</text>
+<line x1="68" y1="216.75" x2="1058" y2="216.75" stroke="#30363d" stroke-dasharray="3 5"/>
+<text x="53" y="220.75" fill="#8b949e" font-size="11" text-anchor="end" font-weight="400">10</text>
+<line x1="68" y1="181.5" x2="1058" y2="181.5" stroke="#30363d" stroke-dasharray="3 5"/>
+<text x="53" y="185.5" fill="#8b949e" font-size="11" text-anchor="end" font-weight="400">20</text>
+<line x1="68" y1="146.25" x2="1058" y2="146.25" stroke="#30363d" stroke-dasharray="3 5"/>
+<text x="53" y="150.25" fill="#8b949e" font-size="11" text-anchor="end" font-weight="400">30</text>
+<line x1="68" y1="111.0" x2="1058" y2="111.0" stroke="#30363d" stroke-dasharray="3 5"/>
+<text x="53" y="115.0" fill="#8b949e" font-size="11" text-anchor="end" font-weight="400">40</text>
+<defs><linearGradient id="fill" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#a78bfa" stop-opacity=".32"/><stop offset="1" stop-color="#a78bfa" stop-opacity=".02"/></linearGradient></defs>
+<polygon points="68,252 68.00,252.00 87.04,220.28 106.08,156.82 125.12,156.82 144.15,149.78 163.19,170.93 182.23,209.70 201.27,216.75 220.31,206.18 239.35,185.03 258.38,195.60 277.42,163.88 296.46,188.55 315.50,160.35 334.54,139.20 353.58,181.50 372.62,163.88 391.65,199.12 410.69,220.28 429.73,188.55 448.77,177.97 467.81,160.35 486.85,121.57 505.88,227.32 524.92,149.78 543.96,223.80 563.00,223.80 582.04,195.60 601.08,223.80 620.12,170.93 639.15,181.50 658.19,153.30 677.23,135.68 696.27,149.78 715.31,209.70 734.35,177.97 753.38,188.55 772.42,244.95 791.46,206.18 810.50,213.22 829.54,206.18 848.58,142.72 867.62,192.07 886.65,142.72 905.69,153.30 924.73,177.97 943.77,216.75 962.81,195.60 981.85,199.12 1000.88,185.03 1019.92,185.03 1038.96,170.93 1058.00,146.25 1058,252" fill="url(#fill)"/>
+<polyline points="68.00,252.00 87.04,220.28 106.08,156.82 125.12,156.82 144.15,149.78 163.19,170.93 182.23,209.70 201.27,216.75 220.31,206.18 239.35,185.03 258.38,195.60 277.42,163.88 296.46,188.55 315.50,160.35 334.54,139.20 353.58,181.50 372.62,163.88 391.65,199.12 410.69,220.28 429.73,188.55 448.77,177.97 467.81,160.35 486.85,121.57 505.88,227.32 524.92,149.78 543.96,223.80 563.00,223.80 582.04,195.60 601.08,223.80 620.12,170.93 639.15,181.50 658.19,153.30 677.23,135.68 696.27,149.78 715.31,209.70 734.35,177.97 753.38,188.55 772.42,244.95 791.46,206.18 810.50,213.22 829.54,206.18 848.58,142.72 867.62,192.07 886.65,142.72 905.69,153.30 924.73,177.97 943.77,216.75 962.81,195.60 981.85,199.12 1000.88,185.03 1019.92,185.03 1038.96,170.93 1058.00,146.25" fill="none" stroke="#a78bfa" stroke-width="3" stroke-linejoin="round"/>
+<text x="68.0" y="277" fill="#8b949e" font-size="12" text-anchor="middle" font-weight="400">Jan</text>
+<text x="163.19230769230768" y="277" fill="#8b949e" font-size="12" text-anchor="middle" font-weight="400">Feb</text>
+<text x="239.34615384615384" y="277" fill="#8b949e" font-size="12" text-anchor="middle" font-weight="400">Mar</text>
+<text x="315.5" y="277" fill="#8b949e" font-size="12" text-anchor="middle" font-weight="400">Apr</text>
+<text x="391.65384615384613" y="277" fill="#8b949e" font-size="12" text-anchor="middle" font-weight="400">May</text>
+<text x="486.84615384615387" y="277" fill="#8b949e" font-size="12" text-anchor="middle" font-weight="400">Jun</text>
+<text x="563.0" y="277" fill="#8b949e" font-size="12" text-anchor="middle" font-weight="400">Jul</text>
+<text x="639.1538461538462" y="277" fill="#8b949e" font-size="12" text-anchor="middle" font-weight="400">Aug</text>
+<text x="734.3461538461538" y="277" fill="#8b949e" font-size="12" text-anchor="middle" font-weight="400">Sep</text>
+<text x="810.5" y="277" fill="#8b949e" font-size="12" text-anchor="middle" font-weight="400">Oct</text>
+<text x="905.6923076923077" y="277" fill="#8b949e" font-size="12" text-anchor="middle" font-weight="400">Nov</text>
+<text x="981.8461538461538" y="277" fill="#8b949e" font-size="12" text-anchor="middle" font-weight="400">Dec</text>
+<text x="49" y="305" fill="#8b949e" font-size="12" text-anchor="start" font-weight="400">Includes synthetic calendar artwork · snapshot, not a live feed.</text>
+</svg>
